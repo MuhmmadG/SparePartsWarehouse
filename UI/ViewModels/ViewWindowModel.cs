@@ -29,6 +29,7 @@ namespace SparePartsWarehouse.UI.ViewModels
         public ICommand ShowMachineSparePartsCostViewCommand { get; }
         public ICommand ShowMachineMachineSpareTotalCostViewCommand { get; }
         public ICommand ShowPurchaseInDetailViewCommand { get; }
+        public ICommand ShowItemPriceListViewCommand {  get; }
 
         public ViewWindowModel()
         {
@@ -61,6 +62,9 @@ namespace SparePartsWarehouse.UI.ViewModels
 
             ShowPurchaseInDetailViewCommand = new RelayCommand(() =>
                 CurrentView = AppHost.GetService<PurchaseInDetailView>());
+
+            ShowItemPriceListViewCommand = new RelayCommand(() =>
+            CurrentView = AppHost.GetService<ItemPriceAnalysisView>());
 
             // أول شاشة
             CurrentView = AppHost.GetService<DashboardView>();

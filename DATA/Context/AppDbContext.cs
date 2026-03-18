@@ -1,6 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using SparePartsWarehouse.CORE.DTO;
 using SparePartsWarehouse.CORE.Entities;
+using SparePartsWarehouse.CORE.View;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -53,6 +54,11 @@ namespace SparePartsWarehouse.DATA.Context
             // DTO ليس جدولًا حقيقيًا
             modelBuilder.Entity<MachineSparePartsCostDetailDto>().HasNoKey();
             modelBuilder.Entity<MachineSparePartsCostDto>().HasNoKey();
+            modelBuilder.Entity<ItemPriceListView>(entity =>
+            {
+                entity.HasNoKey();
+                entity.ToView("ItemPriceList");
+            });
         }
         public DbSet<CORE.Entities.Category> Categories { get; set; }
         public DbSet<CORE.Entities.StoreDepartment> StoreDepartments { get; set; }
@@ -72,6 +78,7 @@ namespace SparePartsWarehouse.DATA.Context
 
         public DbSet<MachineSparePartsCostDto> MachineSparePartsCosts { get; set; }
         public DbSet<ItemMovement> ItemMovements { get; set; }
+        public DbSet<ItemPriceListView> ItemPriceLists { get; set; }
 
     }
 }

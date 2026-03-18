@@ -952,6 +952,19 @@
           }
         }
       },
+      "Refractored.MvvmHelpers/1.6.2": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/MvvmHelpers.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/MvvmHelpers.dll": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
       "System.ClientModel/1.5.1": {
         "type": "package",
         "dependencies": {
@@ -2261,6 +2274,27 @@
         "runtimes/win-x86/native/zlib1.dll"
       ]
     },
+    "Refractored.MvvmHelpers/1.6.2": {
+      "sha512": "pXiyT0ad3QI7IzZSSjVNliyhyyAe7lmNPdfAEgSrtjhF9twrYoKbBlTd58IJc67Fw8QmHEur8F9eBA4rj+BZAg==",
+      "type": "package",
+      "path": "refractored.mvvmhelpers/1.6.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "lib/net461/MvvmHelpers.dll",
+        "lib/net461/MvvmHelpers.pdb",
+        "lib/net461/MvvmHelpers.xml",
+        "lib/netstandard1.0/MvvmHelpers.dll",
+        "lib/netstandard1.0/MvvmHelpers.pdb",
+        "lib/netstandard1.0/MvvmHelpers.xml",
+        "lib/netstandard2.0/MvvmHelpers.dll",
+        "lib/netstandard2.0/MvvmHelpers.pdb",
+        "lib/netstandard2.0/MvvmHelpers.xml",
+        "refractored.mvvmhelpers.1.6.2.nupkg.sha512",
+        "refractored.mvvmhelpers.nuspec"
+      ]
+    },
     "System.ClientModel/1.5.1": {
       "sha512": "k2jKSO0X45IqhVOT9iQB4xralNN9foRQsRvXBTyRpAVxyzCJlG895T9qYrQWbcJ6OQXxOouJQ37x5nZH5XKK+A==",
       "type": "package",
@@ -2350,28 +2384,29 @@
       "MaterialDesignColors >= 5.3.0",
       "MaterialDesignThemes >= 5.3.0",
       "QuestPDF >= 2025.12.3",
+      "Refractored.MvvmHelpers >= 1.6.2",
       "SparePartsWarehouse.CORE >= 1.0.0",
       "SparePartsWarehouse.DATA >= 1.0.0"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Muhmmad Gamal\\.nuget\\packages\\": {},
+    "C:\\Users\\Mega Store\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Muhmmad Gamal\\source\\repos\\SparePartsWarehouse\\UI\\SparePartsWarehouse.UI.csproj",
+      "projectUniqueName": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\SparePartsWarehouse.UI.csproj",
       "projectName": "SparePartsWarehouse.UI",
-      "projectPath": "C:\\Users\\Muhmmad Gamal\\source\\repos\\SparePartsWarehouse\\UI\\SparePartsWarehouse.UI.csproj",
-      "packagesPath": "C:\\Users\\Muhmmad Gamal\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Muhmmad Gamal\\source\\repos\\SparePartsWarehouse\\UI\\obj\\",
+      "projectPath": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\SparePartsWarehouse.UI.csproj",
+      "packagesPath": "C:\\Users\\Mega Store\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Muhmmad Gamal\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Mega Store\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2387,11 +2422,11 @@
         "net10.0-windows7.0": {
           "targetAlias": "net10.0-windows",
           "projectReferences": {
-            "C:\\Users\\Muhmmad Gamal\\source\\repos\\SparePartsWarehouse\\CORE\\SparePartsWarehouse.CORE.csproj": {
-              "projectPath": "C:\\Users\\Muhmmad Gamal\\source\\repos\\SparePartsWarehouse\\CORE\\SparePartsWarehouse.CORE.csproj"
+            "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\CORE\\SparePartsWarehouse.CORE.csproj": {
+              "projectPath": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\CORE\\SparePartsWarehouse.CORE.csproj"
             },
-            "C:\\Users\\Muhmmad Gamal\\source\\repos\\SparePartsWarehouse\\DATA\\SparePartsWarehouse.DATA.csproj": {
-              "projectPath": "C:\\Users\\Muhmmad Gamal\\source\\repos\\SparePartsWarehouse\\DATA\\SparePartsWarehouse.DATA.csproj"
+            "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\DATA\\SparePartsWarehouse.DATA.csproj": {
+              "projectPath": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\DATA\\SparePartsWarehouse.DATA.csproj"
             }
           }
         }
@@ -2406,7 +2441,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net10.0-windows7.0": {
@@ -2427,6 +2462,10 @@
           "QuestPDF": {
             "target": "Package",
             "version": "[2025.12.3, )"
+          },
+          "Refractored.MvvmHelpers": {
+            "target": "Package",
+            "version": "[1.6.2, )"
           }
         },
         "imports": [
@@ -2448,7 +2487,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

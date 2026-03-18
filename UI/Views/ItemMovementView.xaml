@@ -97,8 +97,8 @@
             Header="الوصف"
             MinWidth="150"
             Width="*"
-            Binding="{Binding ItemCode}" 
-                          ElementStyle="{StaticResource CenterCellText}"/>
+            ElementStyle="{StaticResource CenterCellText}"
+            Binding="{Binding ItemCode}" />
 
                     <!-- الكمية -->
                     <DataGridTextColumn

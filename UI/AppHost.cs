@@ -73,6 +73,11 @@ namespace SparePartsWarehouse.UI
             services.AddTransient<DashboardView>();
             services.AddSingleton<ViewWindowModel>();
             services.AddTransient<ViewWindow>();
+
+            services.AddTransient<ItemPriceAnalysisViewModel>();
+            services.AddSingleton<ItemPriceAnalysisView>();
+
+
             _serviceProvider = services.BuildServiceProvider();
 
         }

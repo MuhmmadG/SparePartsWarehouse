@@ -16,6 +16,9 @@
     <Compile Update="Views\ItemMovementView.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Update="Views\ItemPriceAnalysisView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Update="Views\MachineSparePartsCostView.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
