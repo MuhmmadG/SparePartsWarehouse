@@ -9,6 +9,8 @@ namespace SparePartsWarehouse.CORE.DTO
     {
         public DateTime Date { get; set; }
         public string MovementType { get; set; } = null!;
+        public string? Name { get; set; } 
+        public string? DirectionName { get; set; } 
         public string CategoryName { get; set; } = null!;
         public string ItemName { get; set; } = null!;
         public string ItemCode { get; set; } = null!;

@@ -74,7 +74,20 @@
                         </DataGridTextColumn.ElementStyle>
 
                     </DataGridTextColumn>
-
+                    <!-- الاسم -->
+                    <DataGridTextColumn
+Header="الاسم"
+MinWidth="120"
+Width="*"
+Binding="{Binding Name}"
+              ElementStyle="{StaticResource CenterCellText}"/>
+                    <!-- القسم -->
+                    <DataGridTextColumn
+Header="القسم"
+MinWidth="120"
+Width="*"
+Binding="{Binding DirectionName}"
+              ElementStyle="{StaticResource CenterCellText}"/>
 
                     <!-- الفئة -->
                     <DataGridTextColumn

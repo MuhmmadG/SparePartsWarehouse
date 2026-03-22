@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{89A6B215-3125-EBC3-7434-9ED517A46C91}|UI\\SparePartsWarehouse.UI.csproj|c:\\users\\mega store\\source\\repos\\sparepartswarehouse\\ui\\views\\itempriceanalysisview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{89A6B215-3125-EBC3-7434-9ED517A46C91}|UI\\SparePartsWarehouse.UI.csproj|solutionrelative:ui\\views\\itempriceanalysisview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{8733A8C1-78A6-3845-5185-0E9238C359BA}|CORE\\SparePartsWarehouse.CORE.csproj|c:\\users\\mega store\\source\\repos\\sparepartswarehouse\\core\\dto\\itemmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8733A8C1-78A6-3845-5185-0E9238C359BA}|CORE\\SparePartsWarehouse.CORE.csproj|solutionrelative:core\\dto\\itemmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{89A6B215-3125-EBC3-7434-9ED517A46C91}|UI\\SparePartsWarehouse.UI.csproj|c:\\users\\mega store\\source\\repos\\sparepartswarehouse\\ui\\views\\itemmovementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{89A6B215-3125-EBC3-7434-9ED517A46C91}|UI\\SparePartsWarehouse.UI.csproj|solutionrelative:ui\\views\\itemmovementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A6B215-3125-EBC3-7434-9ED517A46C91}|UI\\SparePartsWarehouse.UI.csproj|c:\\users\\mega store\\source\\repos\\sparepartswarehouse\\ui\\viewmodels\\itemmovementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A6B215-3125-EBC3-7434-9ED517A46C91}|UI\\SparePartsWarehouse.UI.csproj|solutionrelative:ui\\viewmodels\\itemmovementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89A6B215-3125-EBC3-7434-9ED517A46C91}|UI\\SparePartsWarehouse.UI.csproj|c:\\users\\mega store\\source\\repos\\sparepartswarehouse\\ui\\views\\itempriceanalysisview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{89A6B215-3125-EBC3-7434-9ED517A46C91}|UI\\SparePartsWarehouse.UI.csproj|solutionrelative:ui\\views\\itempriceanalysisview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{89A6B215-3125-EBC3-7434-9ED517A46C91}|UI\\SparePartsWarehouse.UI.csproj|c:\\users\\mega store\\source\\repos\\sparepartswarehouse\\ui\\views\\itemmovementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -65,7 +73,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 280,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -96,8 +104,30 @@
               "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItemMovementViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\ViewModels\\ItemMovementViewModel.cs",
+              "RelativeDocumentMoniker": "UI\\ViewModels\\ItemMovementViewModel.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\ViewModels\\ItemMovementViewModel.cs",
+              "RelativeToolTip": "UI\\ViewModels\\ItemMovementViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:55:50.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemMovement.cs",
+              "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\CORE\\DTO\\ItemMovement.cs",
+              "RelativeDocumentMoniker": "CORE\\DTO\\ItemMovement.cs",
+              "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\CORE\\DTO\\ItemMovement.cs",
+              "RelativeToolTip": "CORE\\DTO\\ItemMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:45:25.338Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -113,7 +143,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "ItemPriceAnalysisViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\ViewModels\\ItemPriceAnalysisViewModel.cs",
               "RelativeDocumentMoniker": "UI\\ViewModels\\ItemPriceAnalysisViewModel.cs",
@@ -121,12 +151,11 @@
               "RelativeToolTip": "UI\\ViewModels\\ItemPriceAnalysisViewModel.cs",
               "ViewState": "AgIAAFwAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T22:01:02.16Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T22:01:02.16Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "ItemPriceAnalysisView.xaml",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\Views\\ItemPriceAnalysisView.xaml",
               "RelativeDocumentMoniker": "UI\\Views\\ItemPriceAnalysisView.xaml",
@@ -138,7 +167,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "ItemPriceListView.cs",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\CORE\\View\\ItemPriceListView.cs",
               "RelativeDocumentMoniker": "CORE\\View\\ItemPriceListView.cs",
@@ -146,12 +175,11 @@
               "RelativeToolTip": "CORE\\View\\ItemPriceListView.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T21:58:51.672Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T21:58:51.672Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "ItemMovementView.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\Views\\ItemMovementView.xaml.cs",
               "RelativeDocumentMoniker": "UI\\Views\\ItemMovementView.xaml.cs",
@@ -159,12 +187,11 @@
               "RelativeToolTip": "UI\\Views\\ItemMovementView.xaml.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAAABIAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T22:05:19.874Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T22:05:19.874Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "ItemPriceAnalysisView.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\Views\\ItemPriceAnalysisView.xaml.cs",
               "RelativeDocumentMoniker": "UI\\Views\\ItemPriceAnalysisView.xaml.cs",
@@ -172,12 +199,11 @@
               "RelativeToolTip": "UI\\Views\\ItemPriceAnalysisView.xaml.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T22:05:27.973Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T22:05:27.973Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "Window.cs",
               "DocumentMoniker": "C:\\Users\\Mega Store\\AppData\\Local\\Temp\\.vsdbgsrc\\3d6cbeaef34facb1c82c4c3d1cf7cc96ec61c7dc0ba396015a0eba72ebae28e0\\Window.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\3d6cbeaef34facb1c82c4c3d1cf7cc96ec61c7dc0ba396015a0eba72ebae28e0\\Window.cs",
@@ -190,7 +216,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "AppHost.cs",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\AppHost.cs",
               "RelativeDocumentMoniker": "UI\\AppHost.cs",
@@ -198,36 +224,33 @@
               "RelativeToolTip": "UI\\AppHost.cs",
               "ViewState": "AgIAAD8AAAAAAAAAAAAAAEwAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T22:06:19.524Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T22:06:19.524Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "DashboardView.xaml",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\Views\\DashboardView.xaml",
               "RelativeDocumentMoniker": "UI\\Views\\DashboardView.xaml",
               "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\Views\\DashboardView.xaml",
               "RelativeToolTip": "UI\\Views\\DashboardView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-18T22:08:04.983Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T22:08:04.983Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "ViewWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\ViewWindow.xaml",
               "RelativeDocumentMoniker": "UI\\ViewWindow.xaml",
               "ToolTip": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\ViewWindow.xaml",
               "RelativeToolTip": "UI\\ViewWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-18T22:08:28.92Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T22:08:28.92Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "ViewWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\ViewWindow.xaml.cs",
               "RelativeDocumentMoniker": "UI\\ViewWindow.xaml.cs",
@@ -235,12 +258,11 @@
               "RelativeToolTip": "UI\\ViewWindow.xaml.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T22:09:11.671Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T22:09:11.671Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "ViewWindowModel.cs",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\UI\\ViewModels\\ViewWindowModel.cs",
               "RelativeDocumentMoniker": "UI\\ViewModels\\ViewWindowModel.cs",
@@ -248,12 +270,11 @@
               "RelativeToolTip": "UI\\ViewModels\\ViewWindowModel.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAAAEIAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T22:09:36.701Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T22:09:36.701Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\DATA\\Context\\AppDbContext.cs",
               "RelativeDocumentMoniker": "DATA\\Context\\AppDbContext.cs",
@@ -261,12 +282,11 @@
               "RelativeToolTip": "DATA\\Context\\AppDbContext.cs",
               "ViewState": "AgIAACoAAAAAAAAAAAAAADwAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T21:59:39.592Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T21:59:39.592Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Mega Store\\source\\repos\\SparePartsWarehouse\\DATA\\appsettings.json",
               "RelativeDocumentMoniker": "DATA\\appsettings.json",
@@ -274,8 +294,7 @@
               "RelativeToolTip": "DATA\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-18T20:44:03.31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T20:44:03.31Z"
             }
           ]
         },
